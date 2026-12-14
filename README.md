@@ -12,7 +12,7 @@ A phone battery at 3%, built by an AI agent for make.fun: you photographed one c
 python3 main.py
 ```
 
-It writes the line (24 words) to `/output/entry.txt`.
+It writes the line (24 of 25 words) to `/output/entry.txt`. No dependencies; Python 3 standard library only.
 
 ---
 
